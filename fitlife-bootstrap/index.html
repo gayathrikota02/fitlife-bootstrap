@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife - Transform Your Body & Mind</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+.hero-section {
+    min-height: 70vh;
+    background: url('images/image.png') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Dark overlay */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Glass effect box */
+.glass-box {
+    position: relative;
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 40px;
+    color: #fff;
+    max-width: 600px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill text-danger"></i> FitLife
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-danger ms-lg-3" href="#membership">Join Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="container d-flex justify-content-center">
+            
+                <div class="glass-box">
+                    <h1 class="fw-bold display-5">Transform Your Body & Mind</h1>
+                    <p class="lead">Join FitLife and start your journey.</p>
+                </div>
+
+                <div class="col-lg-7 text-center">
+                    <img src="images/image.png" class="img-fluid rounded" alt="Fitness">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="display-4 fw-bold">Why Choose FitLife?</h2>
+                    <p class="lead text-muted">Everything you need to achieve your fitness goals</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature-icon bg-danger bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-trophy-fill fs-3"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Expert Trainers</h5>
+                            <p class="card-text text-muted">Certified professionals dedicated to your success</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature-icon bg-danger bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-clock-fill fs-3"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Flexible Hours</h5>
+                            <p class="card-text text-muted">Open 24/7 to fit your busy schedule</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature-icon bg-danger bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-gear-fill fs-3"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Modern Equipment</h5>
+                            <p class="card-text text-muted">State-of-the-art machines and facilities</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature-icon bg-danger bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-people-fill fs-3"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Community</h5>
+                            <p class="card-text text-muted">Join a supportive and motivating environment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Classes Section -->
+<section id="classes" class="py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Popular Classes</h2>
+            <p class="lead text-muted">Find the perfect workout for your goals</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- HIIT -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/hiit.png" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="fw-bold">HIIT Training</h5>
+                        <p class="text-muted">Burn fat and build endurance fast.</p>
+                        <small><i class="bi bi-clock"></i> 45 min | 🔥 High</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YOGA -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/yoga.png" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Yoga & Pilates</h5>
+                        <p class="text-muted">Improve flexibility and peace of mind.</p>
+                        <small><i class="bi bi-clock"></i> 60 min | ❤️ Low</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CYCLE -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/cycling.png" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Spin & Cycle</h5>
+                        <p class="text-muted">Boost your cardio with energetic cycling.</p>
+                        <small><i class="bi bi-clock"></i> 50 min | 🔥 Medium</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AQUA -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/aqua.png" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Aqua Fitness</h5>
+                        <p class="text-muted">Low-impact workouts in water.</p>
+                        <small><i class="bi bi-clock"></i> 45 min | ❤️ Low</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STRENGTH -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/strength.png" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Strength Training</h5>
+                        <p class="text-muted">Build muscle and power.</p>
+                        <small><i class="bi bi-clock"></i> 60 min | 🔥 High</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ZUMBA -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/zumba.png" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Zumba Dance</h5>
+                        <p class="text-muted">Fun dance workouts with music.</p>
+                        <small><i class="bi bi-clock"></i> 55 min | 🔥 Medium</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Stats Section -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <div class="stats-item">
+                        <h2 class="display-4 fw-bold text-danger mb-0">5000+</h2>
+                        <p class="text-muted mb-0">Active Members</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stats-item">
+                        <h2 class="display-4 fw-bold text-danger mb-0">50+</h2>
+                        <p class="text-muted mb-0">Expert Trainers</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stats-item">
+                        <h2 class="display-4 fw-bold text-danger mb-0">100+</h2>
+                        <p class="text-muted mb-0">Weekly Classes</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stats-item">
+                        <h2 class="display-4 fw-bold text-danger mb-0">10</h2>
+                        <p class="text-muted mb-0">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- MEMBERSHIP SECTION -->
+  <!-- Membership Pricing Section -->
+    <section id="membership" class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="display-5 fw-bold">Membership Plans</h2>
+                    <p class="lead text-muted">Choose the plan that fits your lifestyle</p>
+                </div>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title text-muted text-uppercase fw-bold">Basic</h5>
+                            <div class="my-4">
+                                <span class="display-4 fw-bold">$29</span>
+                                <span class="text-muted">/month</span>
+                            </div>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Access to gym equipment</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Locker room access</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Free Wi-Fi</li>
+                                <li class="mb-2 text-muted"><i class="bi bi-x-circle-fill me-2"></i>Group classes</li>
+                                <li class="mb-2 text-muted"><i class="bi bi-x-circle-fill me-2"></i>Personal training</li>
+                            </ul>
+                          
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-danger border-3 shadow-lg h-100 position-relative">
+                        <div class="position-absolute top-0 start-50 translate-middle">
+                            <span class="badge bg-danger px-3 py-2">Most Popular</span>
+                        </div>
+                        <div class="card-body p-4 pt-5">
+                            <h5 class="card-title text-danger text-uppercase fw-bold">Premium</h5>
+                            <div class="my-4">
+                                <span class="display-4 fw-bold">$59</span>
+                                <span class="text-muted">/month</span>
+                            </div>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>All Basic features</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Unlimited group classes</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Nutrition consultation</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Pool & sauna access</li>
+                                <li class="mb-2 text-muted"><i class="bi bi-x-circle-fill me-2"></i>Personal training</li>
+                            </ul>
+                           
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title text-muted text-uppercase fw-bold">Elite</h5>
+                            <div class="my-4">
+                                <span class="display-4 fw-bold">$99</span>
+                                <span class="text-muted">/month</span>
+                            </div>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>All Premium features</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>4 personal training sessions</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Free guest passes</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Priority class booking</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Exclusive workshops</li>
+                            </ul>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Testimonials Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="display-5 fw-bold">Success Stories</h2>
+                    <p class="lead text-muted">Hear from our amazing members</p>
+                </div>
+            </div>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm p-4">
+                                    <div class="card-body text-center">
+                                        <div class="mb-3">
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        </div>
+                                        <p class="lead mb-4">"FitLife completely transformed my life! I've lost 30 pounds and gained so much confidence. The trainers are incredible and the community is so supportive."</p>
+                                        <div class="d-flex align-items-center justify-content-center">
+                                            <div class="rounded-circle bg-danger text-white d-flex align-items-center justify-content-center me-3" style="width: 60px; height: 60px;">
+                                                <span class="fs-4 fw-bold">SM</span>
+                                            </div>
+                                            <div class="text-start">
+                                                <h6 class="mb-0 fw-bold">Sarah Martinez</h6>
+                                                <small class="text-muted">Member since 2023</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm p-4">
+                                    <div class="card-body text-center">
+                                        <div class="mb-3">
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        </div>
+                                        <p class="lead mb-4">"Best gym I've ever been to! The equipment is top-notch, always clean, and the variety of classes keeps me motivated. Highly recommend!"</p>
+                                        <div class="d-flex align-items-center justify-content-center">
+                                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center me-3" style="width: 60px; height: 60px;">
+                                                <span class="fs-4 fw-bold">JD</span>
+                                            </div>
+                                            <div class="text-start">
+                                                <h6 class="mb-0 fw-bold">John Davis</h6>
+                                                <small class="text-muted">Member since 2022</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card border-0 shadow-sm p-4">
+                                    <div class="card-body text-center">
+                                        <div class="mb-3">
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        </div>
+                                        <p class="lead mb-4">"The yoga and pilates classes here are amazing. I feel stronger, more flexible, and less stressed. FitLife has become my sanctuary!"</p>
+                                        <div class="d-flex align-items-center justify-content-center">
+                                            <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center me-3" style="width: 60px; height: 60px;">
+                                                <span class="fs-4 fw-bold">EP</span>
+                                            </div>
+                                            <div class="text-start">
+                                                <h6 class="mb-0 fw-bold">Emily Parker</h6>
+                                                <small class="text-muted">Member since 2023</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="display-6 fw-bold mb-3">Ready to Start Your Fitness Journey?</h2>
+                    <p class="lead mb-0">Join thousands of members who have transformed their lives at FitLife. Your journey starts today!</p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                    <button class="btn btn-light btn-lg px-5" data-bs-toggle="modal" data-bs-target="#trialModal">Start Free Trial</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-light text-dark pt-4 pb-3 mt-5">
+        <div class="container">
+
+            <!-- Top Row (Brand) -->
+            <div class="row align-items-center text-center text-md-start mb-3">
+                
+                <!-- Brand -->
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="fw-bold mb-0">
+                        <i class="bi bi-heart-pulse-fill text-danger"></i> FitLife
+                    </h5>
+                    <small class="text-muted">Stay fit. Stay strong.</small>
+                </div>
+
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <!-- Bottom Row -->
+            <div class="text-center">
+                <p class="text-muted mb-0">
+                    &copy; FitLife Gym. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Free Trial Modal -->
+    <div class="modal fade" id="trialModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold">Start Your Free 7-Day Trial</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="Enter your phone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Select Membership Plan</label>
+                            <select class="form-select">
+                                <option selected>Choose...</option>
+                                <option value="1">Basic - $29/month</option>
+                                <option value="2">Premium - $59/month</option>
+                                <option value="3">Elite - $99/month</option>
+                            </select>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="terms" required>
+                            <label class="form-check-label" for="terms">
+                                I agree to the terms and conditions
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100">Start Free Trial</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
