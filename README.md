@@ -93,7 +93,7 @@ FitLife/
 
 ### 🌐 Live Website (GitHub Pages)
 
-👉 *Add your live site link here*
+👉 fitlife-bootstrap.netlify.app
 
 ---
 
