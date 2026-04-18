@@ -89,7 +89,7 @@ FitLife/
 
 ### 🔗 GitHub Repository
 
-👉 *Add your repo link here*
+👉 https://github.com/gayathrikota02/fitlife-bootstrap
 
 ### 🌐 Live Website (GitHub Pages)
 
