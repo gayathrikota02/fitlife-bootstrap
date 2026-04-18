@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FitLife</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill text-danger"></i> FitLife
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-danger ms-lg-3" href="index.html#membership">Join Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-dark text-white text-center py-5">
+        <div class="container" style="margin-top: 56px;">
+            <h1 class="display-4 fw-bold mb-3">Get In Touch</h1>
+            <p class="lead">We'd love to hear from you. Let's start your fitness journey together!</p>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="bg-danger bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-geo-alt-fill fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Visit Us</h5>
+                            <p class="text-muted mb-0">123 Fitness Avenue<br>Hyderabad, Hyd 50035<br>India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="bg-primary bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-telephone-fill fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Call Us</h5>
+                            <p class="text-muted mb-0">Main: 9876543211<br>Support: 9394164338<br>Mon-Sun: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="bg-success bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-envelope-fill fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Email Us</h5>
+                            <p class="text-muted mb-0">info@fitlife.com<br>support@fitlife.com<br>careers@fitlife.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="bg-warning bg-gradient text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-clock-fill fs-3"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Hours</h5>
+                            <p class="text-muted mb-0">Open 24/7<br>Staffed Hours:<br>Mon-Fri: 6AM - 10PM<br>Sat-Sun: 7AM - 8PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <div class="row justify-content-center">
+            <div class="col-lg-7 col-md-9">
+
+                <!-- CARD WRAPPER FOR PERFECT CENTER LOOK -->
+                <div class="card shadow border-0 p-4">
+
+                    <h2 class="fw-bold mb-3 text-center">Send Us a Message</h2>
+                    <p class="text-muted text-center mb-4">
+                        Have questions? We’d love to hear from you.
+                    </p>
+
+                    <form id="contactForm" class="needs-validation" novalidate>
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label class="form-label">First Name *</label>
+                                <input type="text" class="form-control" required>
+                                <div class="invalid-feedback">Enter first name</div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Last Name *</label>
+                                <input type="text" class="form-control" required>
+                                <div class="invalid-feedback">Enter last name</div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Email *</label>
+                                <input type="email" class="form-control" required>
+                                <div class="invalid-feedback">Enter valid email</div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control">
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Subject *</label>
+                                <select class="form-select" required>
+                                    <option value="">Choose...</option>
+                                    <option>Membership Inquiry</option>
+                                    <option>Class Info</option>
+                                    <option>Personal Training</option>
+                                    <option>Other</option>
+                                </select>
+                                <div class="invalid-feedback">Select subject</div>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Message *</label>
+                                <textarea class="form-control" rows="4" required></textarea>
+                                <div class="invalid-feedback">Enter message</div>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-danger w-100">
+                                    Send Message
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                    <!-- SUCCESS -->
+                    <div id="successAlert" class="alert alert-success mt-4 text-center d-none">
+                        ✅ Message sent successfully!
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+                    
+                   
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8">
+
+                <div class="card border-0 shadow-sm text-center">
+                    <div class="card-body p-4">
+
+                        <h5 class="fw-bold mb-4">Getting Here</h5>
+
+                        <ul class="list-unstyled mb-0 text-start">
+
+                            <li class="mb-3">
+                                <i class="bi bi-train-front-fill text-danger me-2"></i>
+                                <strong>Metro:</strong> 5 min walk from Kukatpally Metro Station
+                            </li>
+
+                            <li class="mb-3">
+                                <i class="bi bi-bus-front-fill text-danger me-2"></i>
+                                <strong>Bus:</strong> Multiple TSRTC buses stop nearby
+                            </li>
+
+                            <li class="mb-3">
+                                <i class="bi bi-p-square-fill text-danger me-2"></i>
+                                <strong>Parking:</strong> Free parking available
+                            </li>
+
+                            <li>
+                                <i class="bi bi-bicycle-fill text-danger me-2"></i>
+                                <strong>Bike:</strong> Bike parking available at entrance
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- FAQ Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="display-5 fw-bold">Frequently Asked Questions</h2>
+                    <p class="lead text-muted">Quick answers to common questions</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item border-0 shadow-sm mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    <strong>Do you offer a free trial?</strong>
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Yes! We offer a 7-day free trial for all new members. This gives you full access to our facilities, equipment, and group classes. No credit card required to start your trial.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 shadow-sm mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    <strong>What are your membership options?</strong>
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    We offer three membership tiers: Basic ($29/month), Premium ($59/month), and Elite ($99/month). Each tier includes different levels of access to our facilities and services. No long-term contracts required - cancel anytime.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 shadow-sm mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    <strong>Can I bring a guest?</strong>
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Premium and Elite members receive monthly guest passes. Basic members can purchase day passes for guests at $15 per visit. All guests must be 18+ and sign a waiver.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 shadow-sm mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    <strong>Do I need to book classes in advance?</strong>
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    While walk-ins are welcome, we recommend booking popular classes in advance through our mobile app or website to guarantee your spot. Classes can be booked up to 7 days ahead.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 shadow-sm mb-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    <strong>What should I bring to my first visit?</strong>
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Bring comfortable workout clothes, athletic shoes, a water bottle, and a towel. We provide complimentary lockers (bring your own lock), showers with toiletries, and hair dryers. A valid ID is required for check-in.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                    <strong>Are personal trainers available?</strong>
+                                </button>
+                            </h2>
+                            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Yes! Elite members get 4 personal training sessions per month included. Other members can purchase personal training packages starting at $50 per session. All our trainers are certified professionals.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="display-6 fw-bold mb-3">Still Have Questions?</h2>
+                    <p class="lead mb-0">Visit us for a free tour or give us a call. Our team is here to help!</p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                    <a href="tel:5551234567" class="btn btn-light btn-lg px-5">
+                        <i class="bi bi-telephone-fill me-2"></i>Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+         <footer class="bg-light text-dark pt-4 pb-3 mt-5">
+        <div class="container">
+
+            <!-- Top Row (Brand) -->
+            <div class="row align-items-center text-center text-md-start mb-3">
+                
+                <!-- Brand -->
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="fw-bold mb-0">
+                        <i class="bi bi-heart-pulse-fill text-danger"></i> FitLife
+                    </h5>
+                    <small class="text-muted">Stay fit. Stay strong.</small>
+                </div>
+
+
+            </div>
+
+            <hr class="border-secondary">
+            
+            <!-- Bottom Row -->
+            <div class="text-center">
+                <p class="text-muted mb-0">
+                    &copy; FitLife Gym. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
